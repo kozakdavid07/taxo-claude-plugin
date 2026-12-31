@@ -1,0 +1,23 @@
+{
+  "name": "taxo-hu",
+  "displayName": "Taxo",
+  "version": "1.0.0",
+  "description": "For sole proprietors in Hungary (egyéni vállalkozók): compare KATA and flat-rate tax, see tax deadlines, find activity codes, register with Taxo, and check your own tax returns and tax account.",
+  "author": {
+    "name": "Digit Draft Kft.",
+    "email": "support@taxo.hu",
+    "url": "https://www.taxo.hu"
+  },
+  "homepage": "https://www.taxo.hu/utmutato/claude-csatlakoztatas",
+  "license": "MIT",
+  "keywords": [
+    "hungary",
+    "tax",
+    "accounting",
+    "egyéni vállalkozó",
+    "átalányadó",
+    "KATA",
+    "bevallás"
+  ],
+  "privacyPolicyUrl": "https://www.taxo.hu/legal/adatkezeles"
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "taxo": { "type": "http", "url": "https://www.taxo.hu/mcp" }
+  }
+}
